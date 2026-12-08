@@ -5,7 +5,7 @@ import type * as Namecom from "../index.js";
 /**
  * Payload sent when a domain transfers OUT from the webhook subscriber's account to another name.com account.
  */
-export interface DomainTransferInternalOutStatusChange {
+export interface DomainTransferInternalOutStatusChange extends Namecom.WebhookBasePayload {
     /** The name of the subscription event. */
     eventName: DomainTransferInternalOutStatusChange.EventName;
     /** The internal transfer ID for this move, when available. Omitted when no transfer ID has been assigned for the event. */

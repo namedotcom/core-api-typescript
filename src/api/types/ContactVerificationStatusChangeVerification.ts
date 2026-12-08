@@ -7,13 +7,11 @@ export type ContactVerificationStatusChangeVerification =
     | Namecom.ContactVerificationStatusChangeVerification.Unverified;
 
 export namespace ContactVerificationStatusChangeVerification {
-    export interface Verified {
+    export interface Verified extends Namecom.ContactVerificationStatusChangeVerificationOneOf {
         status: "verified";
     }
 
-    export interface Unverified {
+    export interface Unverified extends Namecom.ContactVerificationStatusChangeVerificationOneOf1 {
         status: "unverified";
-        /** The date when the contact should be verified by. */
-        verifyBy: string;
     }
 }

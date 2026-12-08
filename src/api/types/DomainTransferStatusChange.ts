@@ -5,7 +5,7 @@ import type * as Namecom from "../index.js";
 /**
  * Payload sent when a domain transfer IN to name.com is processing. This schema represents transfer-in events where name.com is the gaining registrar.
  */
-export interface DomainTransferStatusChange {
+export interface DomainTransferStatusChange extends Namecom.WebhookBasePayload {
     /** The name of the subscription event */
     eventName: DomainTransferStatusChange.EventName;
     /** The domain that the transfer status has changed for */
